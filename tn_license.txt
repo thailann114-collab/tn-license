@@ -1,0 +1,5 @@
+# Danh sach tai khoan duoc chay TN_M15_VoteBot
+# moi dong: so_tai_khoan,YYYY-MM-DD  (bo trong = vo thoi han)
+79877845,
+900011119,
+220216387,
